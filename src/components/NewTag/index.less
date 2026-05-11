@@ -1,0 +1,126 @@
+.tag {
+  height: 24px;
+  padding: 0 8px;
+  font-weight: 500;
+  font-size: 12px;
+  line-height: 22px;
+  text-align: center;
+  border-radius: 0;
+  border: none;
+  border: 1px solid;
+  font-family: PingFang SC;
+  margin-right: 0;
+
+  &.green {
+    color: rgb(20, 197, 165);
+    border-color: rgba(20, 197, 165, 0.4);
+    background: rgba(20, 197, 165, 0.07);
+  }
+
+  &.blue {
+    color: rgba(0, 118, 217, 1);
+    border-color: rgba(0, 118, 217, 0.4);
+    background-color: rgba(0, 118, 217, 0.08);
+  }
+
+  &.red {
+    color: rgb(227, 77, 89);
+    border-color: rgba(227, 77, 89, 0.4);
+    background: rgba(227, 77, 89, 0.07);
+  }
+
+  &.gray {
+    color: rgba(183, 183, 183, 1);
+    border-color: rgba(208, 208, 208, 1);
+    background: rgba(246, 246, 246, 1);
+  }
+
+  &.yellow {
+    color: rgb(255, 173, 13);
+    border-color: rgba(255, 173, 13, 0.4);
+    background: rgba(255, 173, 13, 0.07);
+  }
+
+  &.purple {
+    color: rgb(143, 0, 255);
+    border-color: rgba(143, 0, 255, 0.4);
+    background: rgba(143, 0, 255, 0.07);
+  }
+  &.tealblue {
+    color: #0c9aa1;
+    border-color: rgba(12, 154, 161, 0.4);
+    background-color: rgba(12, 154, 161, 0.08);
+  }
+  &.primary {
+    color: #fff;
+    // border-color: rgba(0, 118, 217, 0.4);
+    background-color: rgba(0, 92, 244, 1);
+  }
+}
+
+.isDot {
+  padding: 0;
+  background: none !important;
+  border: none !important;
+  padding-left: 12px;
+  position: relative;
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 24px;
+  &::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 9px;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+  }
+  &.green {
+    color: rgb(20, 197, 165);
+    &::before {
+      background: rgb(20, 197, 165);
+    }
+  }
+
+  &.blue {
+    color: rgba(0, 118, 217, 1);
+    &::before {
+      background: rgba(0, 118, 217, 1);
+    }
+  }
+
+  &.red {
+    color: rgb(227, 77, 89);
+    &::before {
+      background: rgb(227, 77, 89);
+    }
+  }
+
+  &.gray {
+    color: rgba(183, 183, 183, 1);
+    &::before {
+      background: rgba(183, 183, 183, 1);
+    }
+  }
+
+  &.yellow {
+    color: rgb(255, 173, 13);
+    &::before {
+      background: rgb(255, 173, 13);
+    }
+  }
+
+  &.purple {
+    color: rgb(143, 0, 255);
+    &::before {
+      background: rgb(143, 0, 255);
+    }
+  }
+  &.tealblue {
+    color: #0c9aa1;
+    &::before {
+      background-color: #0c9aa1;
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "private": true,
+  "author": "hyperchain.cn",
+  "scripts": {
+    "analyze": "cross-env ANALYZE=1 umi build",
+    "build": "umi build && node version.js",
+    "dev": "umi dev",
+    "f2elint-fix": "f2elint fix",
+    "f2elint-scan": "f2elint scan",
+    "postinstall": "umi setup",
+    "setup": "umi setup",
+    "start": "cross-env REACT_APP_ENV=dev npm run dev",
+    "start:dev": "cross-env REACT_APP_ENV=dev npm run dev",
+    "start:pro": "cross-env REACT_APP_ENV=pro npm run dev",
+    "start:test": "cross-env REACT_APP_ENV=test npm run dev"
+  },
+  "husky": {
+    "hooks": {
+      "pre-commit": "f2elint commit-file-scan",
+      "commit-msg": "f2elint commit-msg-scan"
+    }
+  },
+  "dependencies": {
+    "@ant-design/icons": "^5.6.1",
+    "@ant-design/pro-components": "^2.8.7",
+    "@tinymce/tinymce-react": "^5.1.1",
+    "ahooks": "^3.8.4",
+    "antd": "^5.24.9",
+    "antd-img-crop": "^4.25.0",
+    "await-to-js": "^3.0.0",
+    "cross-env": "^7.0.3",
+    "crypto-js": "^4.2.0",
+    "dayjs": "^1.11.7",
+    "echarts": "^5.6.0",
+    "echarts-for-react": "^3.0.2",
+    "enum-plus": "^3.1.7",
+    "file-saver": "^2.0.5",
+    "lodash": "^4.17.21",
+    "md5": "^2.3.0",
+    "monaco-editor": "^0.40.0",
+    "pinyin-pro": "^3.13.0",
+    "qs": "^6.14.0",
+    "react": "^18.3.1",
+    "react-copy-to-clipboard": "^5.1.0",
+    "react-dom": "^18.3.1",
+    "react-list": "^0.8.18",
+    "swiper": "^10.0.4",
+    "tinymce": "^6.8.5",
+    "umi": "^4.4.6",
+    "umi-request": "^1.4.0",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@trivago/prettier-plugin-sort-imports": "^6.0.0",
+    "@types/crypto-js": "^4.2.2",
+    "@types/file-saver": "^2.0.7",
+    "@types/lodash": "^4.14.194",
+    "@types/md5": "^2.3.2",
+    "@types/qs": "^6.9.18",
+    "@types/react": "^18.0.33",
+    "@types/react-copy-to-clipboard": "^5.0.7",
+    "@types/react-dom": "^18.0.11",
+    "@types/react-list": "^0.8.12",
+    "@umijs/plugins": "^4.0.52",
+    "compression-webpack-plugin": "^10.0.0",
+    "f2elint": "^2.2.1",
+    "prettier": "^3.6.2",
+    "tailwindcss": "^3",
+    "typescript": "^5.0.3"
+  }
+}

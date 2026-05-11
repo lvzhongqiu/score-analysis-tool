@@ -1,0 +1,237 @@
+@import './iconfont/iconfont.css';
+
+@font-face {
+  font-family: 'Orbitron';
+  src: url('./assets/fonts/Orbitron.ttf');
+}
+
+@font-face {
+  font-family: 'OxaniumBold';
+  src: url('./assets/fonts/Oxanium-Bold.ttf');
+}
+
+@font-face {
+  font-family: 'Oxanium';
+  src: url('./assets/fonts/Oxanium-Regular.ttf');
+}
+
+@font-face {
+  font-family: 'YouSheBiaoTiHei';
+  src: url('./assets/fonts/YouSheBiaoTiHei.woff');
+}
+
+@font-face {
+  font-family: 'Alibaba PuHuiTi';
+  src: url('./assets/fonts/Alibaba-PuHuiTi.ttf');
+}
+
+@font-face {
+  font-family: 'D-DIN-PRO';
+  src: url('./assets/fonts/D-DIN-PRO.otf');
+}
+
+@font-face {
+  font-family: 'Bebas Neue';
+  src: url('./assets/fonts/BebasNeue-Regular.ttf');
+}
+
+body,
+ul,
+ol,
+li,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+div,
+p,
+span,
+a,
+img,
+canvas,
+svg {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  word-break: break-all;
+}
+
+li {
+  list-style: none;
+}
+
+body {
+  // 单行超出隐藏
+  .ellipsis {
+    overflow: hidden; // 超出的文本隐藏
+    text-overflow: ellipsis; // 溢出用省略号显示
+    white-space: nowrap; // 溢出不换行
+  }
+
+  .ellipsis2 {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box; // 作为弹性伸缩盒子模型显示。
+    -webkit-box-orient: vertical; // 设置伸缩盒子的子元素排列方式--从上到下垂直排列
+    -webkit-line-clamp: 2; // 显示的行
+  }
+
+  .confirmModal {
+    .ant-modal-confirm-btns {
+      margin-top: 24px;
+    }
+
+    .ant-modal-content .ant-modal-body {
+      padding: 28px 32px 20px !important;
+    }
+
+    .ant-modal-confirm-body .ant-modal-confirm-title {
+      color: rgba(0, 0, 0, 0.85);
+      font-size: 16px;
+      font-weight: 500;
+      line-height: 24px;
+      margin-bottom: 10px;
+    }
+
+    .ant-modal-confirm-body .ant-modal-confirm-content {
+      color: rgba(0, 0, 0, 0.45);
+      font-size: 14px;
+      line-height: 22px;
+    }
+
+    .ant-modal-body {
+      padding: 28px 32px 20px;
+    }
+
+    .ant-modal-confirm-paragraph {
+      max-width: none;
+    }
+  }
+
+  .errorModal {
+    .ant-modal-content {
+      padding: 22px 24px 24px;
+    }
+
+    .ant-modal-confirm-body {
+      position: relative;
+      padding-left: 36px;
+    }
+
+    .ant-modal-body .ant-modal-confirm-body .ant-modal-confirm-content {
+      // padding-left: 36px;
+      margin-block-start: 10px;
+      color: rgba(0, 0, 0, 0.6);
+    }
+
+    .ant-modal-body {
+      padding: 0 !important;
+    }
+
+    .ant-modal-close {
+      top: 16px;
+      inset-inline-end: 24px;
+    }
+  }
+
+  .controlledModal {
+    .ant-modal {
+      .ant-modal-header .ant-modal-title {
+        box-shadow: none !important;
+        padding: 24px 32px 0;
+      }
+      .ant-modal-body {
+        padding: 24px 32px 20px;
+      }
+      .ant-modal-footer {
+        padding: 0 32px 20px;
+        box-shadow: none !important;
+      }
+    }
+  }
+
+  .chartsTooltipBox {
+    border-radius: 6px;
+    padding: 8px;
+    background: rgba(93, 185, 222, 0.19);
+    overflow: hidden;
+    position: relative;
+    &::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 0;
+      margin: auto;
+      backdrop-filter: blur(4px);
+    }
+
+    .title {
+      position: relative;
+      z-index: 1;
+      font-family: PingFang SC;
+      font-size: 12px;
+      font-weight: 500;
+      line-height: 20px;
+      text-align: left;
+      color: rgba(255, 255, 255, 0.85);
+      margin-bottom: 4px;
+    }
+
+    .item {
+      position: relative;
+      z-index: 1;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 6px 9px;
+      border-radius: 4px;
+      background: rgba(4, 37, 51, 0.9);
+      box-shadow: 6px 0 20px 0 rgba(34, 87, 188, 0.1);
+      margin-bottom: 4px;
+
+      &:last-child {
+        margin-bottom: 0;
+      }
+
+      .itemName {
+        flex: 1;
+        display: flex;
+        align-items: center;
+        font-family: PingFang SC;
+        font-size: 12px;
+        font-weight: 400;
+        text-align: left;
+        color: #fff;
+        min-width: 80px;
+        margin-right: 16px;
+
+        .bar {
+          margin: 0 10px 0 3px;
+          width: 11px;
+          height: 11px;
+          border-radius: 2px;
+          background: var(--background);
+        }
+        .line {
+          margin: 0 10px 0 3px;
+          width: 11px;
+          height: 2px;
+          background-color: var(--background);
+        }
+      }
+
+      .itemValue {
+        font-family: PingFang SC;
+        font-size: 12px;
+        font-weight: 600;
+        text-align: right;
+        color: #fff;
+      }
+    }
+  }
+}

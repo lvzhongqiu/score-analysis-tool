@@ -1,0 +1,10 @@
+build/
+coverage/
+dist/
+es/
+lib/
+node_modules/
+public/tinymce/
+**/*.min.js
+**/*-min.js
+**/*.bundle.js

@@ -1,0 +1,107 @@
+# Ops Web 项目通用规则
+
+## 技术栈
+- React 18 + TypeScript
+- Umi 4 框架
+- Ant Design 5.x
+- Less 样式预处理器
+- f2elint 代码规范工具
+
+## 代码风格规范
+
+### TypeScript
+- 优先使用 TypeScript，避免使用 `any`，必要时使用 `unknown`
+- 为组件 Props 定义明确的接口类型
+- 使用类型推断，避免不必要的类型注解
+- 接口命名使用 PascalCase，类型定义使用 `interface` 或 `type`
+- 导出类型时使用 `export type` 或 `export interface`
+
+### React 组件
+- 使用函数式组件和 Hooks，不使用类组件
+- 组件文件使用 PascalCase 命名（如 `CommonCard.tsx`）
+- 组件内部使用 `export default` 导出
+- 自定义 Hooks 以 `use` 开头命名
+- Props 解构时使用明确的类型定义
+
+### 文件组织
+- 页面组件放在 `src/pages/` 目录下
+- 通用组件放在 `src/components/` 目录下
+- 业务逻辑放在 `src/business/` 目录下
+- 工具函数放在 `src/utils/` 目录下
+- 服务接口放在 `src/services/` 目录下
+- 每个组件目录包含 `index.tsx` 和 `index.less` 文件
+
+### 导入顺序
+1. React 相关导入
+2. 第三方库导入（antd、umi 等）
+3. 图标库导入（@ant-design/icons）
+4. 工具库导入（dayjs、lodash 等）
+5. 项目内部组件导入（@/components）
+6. 项目内部工具导入（@/utils、@/hooks）
+7. 项目内部服务导入（@/services）
+8. 样式文件导入（相对路径）
+
+### 样式规范
+- 使用 Less 预处理器
+- 样式文件与组件文件同名（如 `index.less`）
+- 使用 CSS Modules，通过 `styles` 对象引用类名
+- 类名使用 camelCase 命名
+- 避免使用内联样式，特殊情况除外
+- 全局样式放在 `src/global.less` 或 `src/overrides.less`
+
+### 命名规范
+- 组件名：PascalCase（如 `CommonTable`）
+- 文件名：PascalCase（组件文件）或 camelCase（工具文件）
+- 变量名：camelCase
+- 常量名：UPPER_SNAKE_CASE
+- 函数名：camelCase
+- 接口/类型名：PascalCase
+
+### 代码质量
+- 保持函数简洁，单一职责原则
+- 使用有意义的变量和函数名
+- 添加必要的注释，特别是复杂逻辑
+- 避免深层嵌套，使用早期返回
+- 使用可选链操作符 `?.` 和空值合并操作符 `??`
+- 合理使用 `useMemo` 和 `useCallback` 优化性能
+
+### 表单处理
+- 使用 Ant Design 的 Form 组件
+- 使用 `Form.useForm()` 创建表单实例
+- 表单验证规则使用 Form.Item 的 `rules` 属性
+- 复杂表单使用 `FormElement` 组件封装
+
+### 表格处理
+- 使用 `RequestTable` 组件统一表格样式和功能
+- 分页配置统一处理
+- 支持序号列、排序、筛选等功能
+
+### 路由和导航
+- 路由配置在 `config/routes.ts` 中定义
+- 使用 `history` 进行编程式导航
+- 使用 `useSearchParams` Hook 处理 URL 参数
+
+### 错误处理
+- 使用 `NewMessage` 组件显示错误提示
+- 使用 `useConfirm` Hook 处理确认操作
+- API 错误统一在 `request.tsx` 中处理
+
+### 注释规范
+- 复杂业务逻辑添加注释说明
+- 组件 Props 使用 JSDoc 注释
+- 工具函数添加功能说明注释
+- 临时代码或 TODO 标记清楚
+
+### Git 提交
+- 遵循 f2elint 的提交规范
+- 提交前运行 `npm run f2elint-scan` 检查代码
+- 提交信息清晰描述变更内容
+
+## 最佳实践
+- 优先使用项目已有的通用组件（RequestTable、CommonFormItems、ControlledModal 等）
+- 复用代码，避免重复实现
+- 保持代码简洁和可读性
+- 遵循 DRY（Don't Repeat Yourself）原则
+- 及时清理未使用的导入和代码
+- 保持组件职责单一，便于维护和测试
+
