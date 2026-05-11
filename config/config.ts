@@ -45,6 +45,15 @@ export default defineConfig({
   npmClient: 'yarn',
   esbuildMinifyIIFE: true,
   autoprefixer: { flexbox: 'no-2009' },
+  /** 不展示 / 不使用站点标签图标：关闭自动 favicon，并用透明占位避免浏览器请求默认 umi 图标 */
+  favicons: [],
+  links: [
+    {
+      rel: 'icon',
+      type: 'image/png',
+      href: 'data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mP8z8BQDwAEhQGAhKmMIQAAAABJRU5ErkJggg==',
+    },
+  ],
   headScripts: [
     '/tinymce/tinymce.min.js',
     '/tinymce/langs/zh-Hans.js',
