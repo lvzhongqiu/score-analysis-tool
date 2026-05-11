@@ -5,7 +5,6 @@
 /src/.umi
 /src/.umi-production
 /src/.umi-test
-/dist
 .swc
 yarn-error.log
 .DS_Store

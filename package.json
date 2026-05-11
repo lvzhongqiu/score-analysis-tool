@@ -1,6 +1,6 @@
 {
   "private": true,
-  "author": "hyperchain.cn",
+  "author": "lvzhongqiu",
   "scripts": {
     "analyze": "cross-env ANALYZE=1 umi build",
     "build": "umi build && node version.js",
